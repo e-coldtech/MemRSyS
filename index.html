@@ -141,7 +141,7 @@
         <div class="card">
             <div class="metric">PDK+</div>
             <h3>Ayrı Memristör PDK'sı</h3>
-            <p>Memristör hücresi standart CMOS PDK'sında bulunmaz. Cihaz modeli, DRC/LVS kuralları ve hücre kütüphanesinden oluşan ayrı bir süreç modülü PDK'sı gerekir. SKY130'da bu kütüphane ayrı sunulur (<em>sky130_fd_pr_reram</em>).</p>
+            <p>Memristör hücresi standart CMOS PDK'sında bulunmaz. Cihaz modeli, DRC/LVS kuralları ve hücre kütüphanesinden oluşan ayrı bir süreç modülü PDK'sı gerekir. SKY130'da bu kütüphane ayrı sunulur (<em>sky130_fd_pr_reram</em>). YİTAL 110 nm ve 65 nm için böyle bir PDK bugün mevcut değildir; her iki süreç için ayrı ayrı tasarlanacaktır.</p>
         </div>
         <div class="card">
             <div class="metric">TRL 2-3</div>
@@ -436,7 +436,7 @@
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:2px">
         <div class="milestone ms-todo">○ Sayısal bloklar → 110 nm hücre kütüphanesi</div>
         <div class="milestone ms-todo">○ Analog bloklar → 110 nm PDK</div>
-        <div class="milestone ms-todo">○ Ayrı memristör modül PDK'sı</div>
+        <div class="milestone ms-todo">○ 110 nm memristör PDK'sı tasarımı (mevcut değil)</div>
         <div class="milestone ms-todo">○ İlk yerli karma sinyal test çipi</div>
         <div class="milestone ms-todo">○ İHA/aviyonik saha testleri</div>
         <div class="milestone ms-todo">○ NRE anlaşmaları (savunma OEM)</div>
@@ -466,7 +466,7 @@
       </div>
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:2px">
         <div class="milestone ms-todo">○ 65 nm'ye taşıma (sayısal + analog)</div>
-        <div class="milestone ms-todo">○ 65 nm memristör PDK'sı</div>
+        <div class="milestone ms-todo">○ 65 nm memristör PDK'sı ayrı tasarım (mevcut değil)</div>
         <div class="milestone ms-todo">○ Monolitik NPU ASIC</div>
         <div class="milestone ms-todo">○ RISC-V AXI4 entegrasyon</div>
         <div class="milestone ms-todo">○ IP lisans / royalty modeli</div>
@@ -502,7 +502,7 @@
       <div style="background:#ffffff05;border:1px solid #ffffff0e;border-radius:8px;padding:16px">
         <div style="width:32px;height:32px;border-radius:8px;background:#00FFB218;display:flex;align-items:center;justify-content:center;font-size:1.2rem;margin-bottom:10px">🏭</div>
         <div style="color:#00FFB2;font-weight:600;font-size:.9rem;margin-bottom:6px">YİTAL Memristör PDK'sı</div>
-        <p style="color:#607d8b;font-size:.82rem;line-height:1.55">Standart CMOS PDK'sına ek, ayrı memristör modül PDK'sı: önce 110 nm, ardından 65 nm. Yerli foundry ile üretim.</p>
+        <p style="color:#607d8b;font-size:.82rem;line-height:1.55">Standart CMOS PDK'sına ek memristör modül PDK'sı bugün mevcut değil; 110 nm ve 65 nm için ayrı ayrı tasarlanacak. Yerli foundry ile üretim.</p>
       </div>
       <div style="background:#ffffff05;border:1px solid #ffffff0e;border-radius:8px;padding:16px">
         <div style="width:32px;height:32px;border-radius:8px;background:#C9972A18;display:flex;align-items:center;justify-content:center;font-size:1.2rem;margin-bottom:10px">🌍</div>
